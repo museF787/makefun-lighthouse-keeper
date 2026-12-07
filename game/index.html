@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Lighthouse Keeper's Last Night</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #070d18;
+      color: #f3e7cf;
+      font-family: Georgia, "Times New Roman", serif;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+    #stage-wrap {
+      position: relative;
+      width: min(100vw, 1280px);
+      aspect-ratio: 16 / 9;
+      max-height: 100vh;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+      border: 1px solid rgba(235, 198, 124, 0.22);
+      background: #0b1424;
+    }
+    #game-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: crosshair;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage-wrap">
+    <canvas id="game-canvas" width="1280" height="720" aria-label="The Lighthouse Keeper's Last Night"></canvas>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
